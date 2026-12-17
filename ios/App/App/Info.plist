@@ -17,13 +17,22 @@
 	<key>CFBundlePackageType</key>
 	<string>APPL</string>
 	<key>CFBundleShortVersionString</key>
-	<string>$(MARKETING_VERSION)</string>
+	<string>1.3.0</string>
 	<key>CFBundleVersion</key>
-	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<string>3</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
 	<key>NSCameraUsageDescription</key>
 	<string>用于拍照上传学校试卷与英语/语文朗读卷</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>用于在家庭 Wi-Fi 下优先直连极空间内网，大幅提升打开与图片加载速度</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>用于保存生成的错题巩固卷与朗读汇总</string>
 	<key>NSPhotoLibraryUsageDescription</key>
