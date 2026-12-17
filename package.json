@@ -1,6 +1,6 @@
 {
   "name": "mistake-notebook-mobile",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "宝贝错题收纳集 Android APK & iOS IPA 打包工程",
   "private": true,
   "dependencies": {
