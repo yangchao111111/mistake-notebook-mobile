@@ -1,0 +1,16 @@
+{
+  "appId": "work.shys.mistakenotebook",
+  "appName": "错题收纳集",
+  "webDir": "www",
+  "server": {
+    "url": "https://ct.sh-ys.work",
+    "cleartext": false,
+    "allowNavigation": [
+      "ct.sh-ys.work",
+      "*.sh-ys.work"
+    ]
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
