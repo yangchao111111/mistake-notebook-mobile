@@ -11,6 +11,10 @@
     ]
   },
   "android": {
-    "allowMixedContent": true
+    "allowMixedContent": true,
+    "appendUserAgent": "MistakeNotebookApp/1.2.0 Build/2"
+  },
+  "ios": {
+    "appendUserAgent": "MistakeNotebookApp/1.2.0 Build/2"
   }
 }
